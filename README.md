@@ -109,4 +109,6 @@ You can find a detailed project report including design decisions, architecture,
 - **Junaid Jamshed** -->
 
 ---
+<img width="1919" height="1079" alt="quiz-gen" src="https://github.com/user-attachments/assets/563ec841-a626-41d0-bcc0-9cd17b67fe68" />
+<img width="1919" height="1079" alt="quiz-gen-prompt" src="https://github.com/user-attachments/assets/8a8d6445-e5dd-4952-a8e1-78dc427b2dcb" />
 
